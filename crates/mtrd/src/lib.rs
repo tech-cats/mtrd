@@ -10,6 +10,7 @@ mod generation;
 mod languages;
 mod manifest_format;
 mod schematic;
+mod service;
 mod topology;
 
 use std::collections::BTreeMap;
@@ -27,6 +28,11 @@ pub use schematic::{
     SchematicRouteVisit, SchematicStation, SchematicStationColor, SchematicStationOptions,
     SchematicStationPort, SchematicStationSymbol, SchematicStrokeAlignment, SchematicValueError,
     render_schematic_svg, validate_schematic,
+};
+pub use service::{
+    PatternError, ResolvedPattern, ResolvedService, Service, ServiceError, ServiceIdentity,
+    ServiceManifest, ServiceNetwork, ServicePattern, ServiceSection, ServiceTitle,
+    resolve_services,
 };
 pub use topology::{
     ContractedEdge, ContractedNode, ContractedPath, ContractedTopology, DensityAnalysis,

@@ -1,0 +1,13 @@
+services:
+- id: U5
+  line: U5
+  patterns:
+  - id: westbound
+    from: hoenow
+    to: hauptbahnhof
+  - id: eastbound
+    from: hauptbahnhof
+    to: hoenow
+  - id: kurzlaeufer
+    from: hauptbahnhof
+    to: kaulsdorf-nord

@@ -1,0 +1,127 @@
+services:
+- id: EAL
+  line: EAL
+  patterns:
+  - id: LOW-ADM
+    from: LOW
+    via:
+    - FOT
+    to: ADM
+  - id: LMC-ADM
+    from: LMC
+    via:
+    - FOT
+    to: ADM
+  - id: ADM-LOW
+    from: ADM
+    via:
+    - FOT
+    to: LOW
+  - id: ADM-LMC
+    from: ADM
+    via:
+    - FOT
+    to: LMC
+  - id: ADM-RAC-TAP
+    from: ADM
+    via:
+    - RAC
+    to: TAP
+  - id: TAP-RAC-ADM
+    from: TAP
+    via:
+    - RAC
+    to: ADM
+- id: TML
+  line: TML
+  patterns:
+  - id: WKS-TUM
+    from: WKS
+    to: TUM
+  - id: TUM-WKS
+    from: TUM
+    to: WKS
+- id: KTL
+  line: KTL
+  patterns:
+  - id: WHA-TIK
+    from: WHA
+    to: TIK
+  - id: TIK-WHA
+    from: TIK
+    to: WHA
+- id: TWL
+  line: TWL
+  patterns:
+  - id: CEN-TSW
+    from: CEN
+    to: TSW
+  - id: TSW-CEN
+    from: TSW
+    to: CEN
+- id: ISL
+  line: ISL
+  patterns:
+  - id: KET-CHW
+    from: KET
+    to: CHW
+  - id: CHW-KET
+    from: CHW
+    to: KET
+- id: SIL
+  line: SIL
+  patterns:
+  - id: ADM-SOH
+    from: ADM
+    to: SOH
+  - id: SOH-ADM
+    from: SOH
+    to: ADM
+- id: TKL
+  line: TKL
+  patterns:
+  - id: NOP-POA
+    from: NOP
+    to: POA
+  - id: POA-NOP
+    from: POA
+    to: NOP
+  - id: NOP-LHP
+    from: NOP
+    to: LHP
+  - id: LHP-NOP
+    from: LHP
+    to: NOP
+  - id: TIK-LHP
+    from: TIK
+    to: LHP
+  - id: LHP-TIK
+    from: LHP
+    to: TIK
+- id: TCL
+  line: TCL
+  patterns:
+  - id: HOK-TUC
+    from: HOK
+    to: TUC
+  - id: TUC-HOK
+    from: TUC
+    to: HOK
+- id: AEL
+  line: AEL
+  patterns:
+  - id: HOK-AWE
+    from: HOK
+    to: AWE
+  - id: AWE-HOK
+    from: AWE
+    to: HOK
+- id: DRL
+  line: DRL
+  patterns:
+  - id: SUN-DIS
+    from: SUN
+    to: DIS
+  - id: DIS-SUN
+    from: DIS
+    to: SUN
