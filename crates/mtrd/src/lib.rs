@@ -9,6 +9,7 @@
 mod generation;
 mod languages;
 mod manifest_format;
+mod pids;
 mod schematic;
 mod service;
 mod topology;
@@ -19,6 +20,7 @@ pub use generation::{
     DensityEstimator, DensityReshapeOptions, DensityWarpMethod, GenerationManifest,
 };
 pub use languages::{LanguageError, Languages};
+pub use pids::{PidsDisplay, PidsLabels, PidsManifest, PidsRenderError, render_pids_svg};
 pub use schematic::{
     OctilinearAxis, SchematicBackgroundOptions, SchematicCommonStationFill,
     SchematicCommonStationOptions, SchematicCommonStationStroke, SchematicCorner,

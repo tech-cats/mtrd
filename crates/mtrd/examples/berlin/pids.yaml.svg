@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="360" viewBox="0 0 1920 360" preserveAspectRatio="none" font-family="Noto Sans, sans-serif" text-anchor="middle">
+<rect width="1920" height="360" fill="white"/>
+<rect width="1920" height="88" fill="#142237"/>
+<rect width="540" height="88" fill="#7F4E2D"/>
+<path d="M540 88 V360" stroke="#D3DAE3" stroke-width="3"/>
+<text x="270" y="59" font-size="43.00" font-weight="700" fill="white">U-Bahn-Linie 5</text>
+<text x="1230" y="59" font-size="43.00" font-weight="700" fill="white">Endstation: Hauptbahnhof</text>
+<g id="information" text-anchor="start"><text x="36" y="145" font-size="28.00" font-weight="500" fill="#536378">Nächster Halt</text>
+<text x="36" y="210" font-size="55.00" font-weight="700" fill="#142237">Alexanderplatz</text>
+<g id="interchanges"><text x="36" y="265" font-size="23.00" font-weight="500" fill="#536378">Übergang zu</text>
+<g text-anchor="middle"><rect x="36" y="279" rx="6" width="88" height="48" fill="#DA421E"/><text x="80" y="312" font-size="29.00" font-weight="700" fill="black">U2</text>
+<rect x="136" y="279" rx="6" width="88" height="48" fill="#224F86"/><text x="180" y="312" font-size="29.00" font-weight="700" fill="white">U8</text>
+</g></g></g><g id="route"><path class="past" d="M694 184 H962" stroke="#AAAAAA" stroke-width="10"/><g class="current" fill="none" stroke="#7F4E2D" stroke-width="8" stroke-linejoin="round"><path d="M999 170 l14 14 -14 14"/><path d="M1029 170 l14 14 -14 14"/><path d="M1059 170 l14 14 -14 14"/><path d="M1089 170 l14 14 -14 14"/><path d="M1119 170 l14 14 -14 14"/><path d="M1149 170 l14 14 -14 14"/><path d="M1179 170 l14 14 -14 14"/></g><path class="future" d="M1230 184 H1498" stroke="#7F4E2D" stroke-width="10"/><path class="future" d="M1498 184 H1766" stroke="#7F4E2D" stroke-width="10"/><circle cx="694" cy="184" r="13" fill="white" stroke="#AAAAAA" stroke-width="7"/><text x="694" y="259" font-size="29.00" font-weight="500" fill="#AAAAAA">Strausberger</text>
+<text x="694" y="295" font-size="29.00" font-weight="500" fill="#AAAAAA">Platz</text>
+<circle cx="962" cy="184" r="13" fill="white" stroke="#AAAAAA" stroke-width="7"/><text x="962" y="259" font-size="28.02" font-weight="500" fill="#AAAAAA">Schillingstraße</text>
+<circle cx="1230" cy="184" r="20" fill="#7F4E2D" stroke="#7F4E2D" stroke-width="7"/><text x="1230" y="259" font-size="29.00" font-weight="700" fill="#142237">Alexanderplatz</text>
+<circle cx="1498" cy="184" r="13" fill="white" stroke="#7F4E2D" stroke-width="7"/><text x="1498" y="259" font-size="29.00" font-weight="500" fill="#142237">Rotes Rathaus</text>
+<circle cx="1766" cy="184" r="13" fill="white" stroke="#7F4E2D" stroke-width="7"/><text x="1766" y="259" font-size="29.00" font-weight="500" fill="#142237">Museumsinsel</text>
+</g></svg>
