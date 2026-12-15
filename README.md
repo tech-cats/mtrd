@@ -290,9 +290,8 @@ also specified in metres and converted to SVG user units by the global scale.
 Canonical YAML and JSON always include `coordinates`, `type`, and the resolved
 `axes`, including when defaults were omitted on input.
 
-The bundled topology example contains an ordinary line, a branched line, and a
-loop line. Print it with `mtrd example topology`, or inspect
-[`crates/mtrd/examples/topology.yaml`](crates/mtrd/examples/topology.yaml).
+For shared segments and branches, see the East Rail and Tseung Kwan O lines
+in the [Hong Kong topology](crates/mtrd/examples/hk/topology.yaml).
 
 An explicit `transparent: false` may accompany a background colour and
 `colour` is accepted on input; canonical output uses `color` and omits the

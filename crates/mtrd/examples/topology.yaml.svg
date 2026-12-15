@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 336" width="496" height="336" role="img">
+  <title>Metro topology map</title>
+  <rect x="0" y="0" width="496" height="336" fill="#FFFFFF" />
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path data-line-id="red" d="M48 228 L168 168" stroke="#E53935" stroke-width="5" />
+    <path data-line-id="red" d="M168 168 L288 108" stroke="#E53935" stroke-width="5" />
+    <path data-line-id="blue" d="M168 48 L168 168" stroke="#1976D2" stroke-width="5" />
+    <path data-line-id="blue" d="M168 168 L168 288" stroke="#1976D2" stroke-width="5" />
+  </g>
+  <g font-family="sans-serif" font-size="14">
+    <g data-station-id="west"><circle cx="48" cy="228" r="3.125" fill="#FFFFFF" /><circle cx="48" cy="228" r="3.75" fill="none" stroke="#E53935" stroke-width="1.25" />
+<text x="57.75" y="228" dominant-baseline="middle">West</text></g>
+    <g data-station-id="central"><circle cx="168" cy="168" r="3.75" fill="#FFFFFF" /><circle cx="168" cy="168" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+<text x="178.375" y="168" dominant-baseline="middle">Central</text></g>
+    <g data-station-id="park"><circle cx="288" cy="108" r="3.125" fill="#FFFFFF" /><circle cx="288" cy="108" r="3.75" fill="none" stroke="#E53935" stroke-width="1.25" />
+<text x="297.75" y="108" dominant-baseline="middle">Park</text></g>
+    <g data-station-id="north"><circle cx="168" cy="48" r="3.125" fill="#FFFFFF" /><circle cx="168" cy="48" r="3.75" fill="none" stroke="#1976D2" stroke-width="1.25" />
+<text x="177.75" y="48" dominant-baseline="middle">North</text></g>
+    <g data-station-id="south"><circle cx="168" cy="288" r="3.125" fill="#FFFFFF" /><circle cx="168" cy="288" r="3.75" fill="none" stroke="#1976D2" stroke-width="1.25" />
+<text x="177.75" y="288" dominant-baseline="middle">South</text></g>
+  </g>
+</svg>

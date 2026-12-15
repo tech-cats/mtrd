@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2236 921" width="2236" height="921" role="img">
+  <title>Metro topology map</title>
+  <rect x="0" y="0" width="2236" height="921" fill="#FFFFFF" />
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path data-line-id="U5" d="M48 288 L133 373" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M133 373 L218 458" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M218 458 L383 578" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M383 578 L488 473" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M488 473 L588 373" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M588 373 L708 253" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M708 253 L858 353" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M858 353 L923 418" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M923 418 L988 483" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M988 483 L1053 548" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1053 548 L1118 613" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1118 613 L1183 678" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1183 678 L1248 743" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1248 743 L1313 808" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1313 808 L1378 873" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1378 873 L1443 808" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1443 808 L1508 743" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1508 743 L1573 678" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1573 678 L1638 613" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1638 613 L1703 548" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1703 548 L1768 483" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1768 483 L1833 418" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1833 418 L1898 353" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1898 353 L1963 288" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U5" d="M1963 288 L2028 223" stroke="#7F4E2D" stroke-width="5" />
+    <path data-line-id="U2" d="M708 48 L708 253" stroke="#DA421E" stroke-width="5" />
+    <path data-line-id="U2" d="M708 253 L708 508" stroke="#DA421E" stroke-width="5" />
+    <path data-line-id="U8" d="M503 48 L708 253" stroke="#224F86" stroke-width="5" />
+    <path data-line-id="U8" d="M708 253 L858 538" stroke="#224F86" stroke-width="5" />
+    <path data-line-id="U6" d="M383 288 L383 578" stroke="#7E4B84" stroke-width="5" />
+    <path data-line-id="U6" d="M383 578 L383 738" stroke="#7E4B84" stroke-width="5" />
+  </g>
+  <g font-family="sans-serif" font-size="14">
+    <g data-station-id="hauptbahnhof"><circle cx="48" cy="288" r="3.125" fill="#FFFFFF" /><circle cx="48" cy="288" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="57.75" y="288" dominant-baseline="middle">Hauptbahnhof</text></g>
+    <g data-station-id="bundestag"><circle cx="133" cy="373" r="3.125" fill="#FFFFFF" /><circle cx="133" cy="373" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="142.75" y="373" dominant-baseline="middle">Bundestag</text></g>
+    <g data-station-id="brandenburger-tor"><circle cx="218" cy="458" r="3.125" fill="#FFFFFF" /><circle cx="218" cy="458" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="227.75" y="458" dominant-baseline="middle">Brandenburger Tor</text></g>
+    <g data-station-id="unter-den-linden"><circle cx="383" cy="578" r="3.75" fill="#FFFFFF" /><circle cx="383" cy="578" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+<text x="393.375" y="578" dominant-baseline="middle">Unter den Linden</text></g>
+    <g data-station-id="museumsinsel"><circle cx="488" cy="473" r="3.125" fill="#FFFFFF" /><circle cx="488" cy="473" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="497.75" y="473" dominant-baseline="middle">Museumsinsel</text></g>
+    <g data-station-id="rotes-rathaus"><circle cx="588" cy="373" r="3.125" fill="#FFFFFF" /><circle cx="588" cy="373" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="597.75" y="373" dominant-baseline="middle">Rotes Rathaus</text></g>
+    <g data-station-id="alexanderplatz"><circle cx="708" cy="253" r="3.75" fill="#FFFFFF" /><circle cx="708" cy="253" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+<text x="718.375" y="253" dominant-baseline="middle">Alexanderplatz</text></g>
+    <g data-station-id="schillingstrasse"><circle cx="858" cy="353" r="3.125" fill="#FFFFFF" /><circle cx="858" cy="353" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="867.75" y="353" dominant-baseline="middle">Schillingstraße</text></g>
+    <g data-station-id="strausberger-platz"><circle cx="923" cy="418" r="3.125" fill="#FFFFFF" /><circle cx="923" cy="418" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="932.75" y="418" dominant-baseline="middle">Strausberger Platz</text></g>
+    <g data-station-id="weberwiese"><circle cx="988" cy="483" r="3.125" fill="#FFFFFF" /><circle cx="988" cy="483" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="997.75" y="483" dominant-baseline="middle">Weberwiese</text></g>
+    <g data-station-id="frankfurter-tor"><circle cx="1053" cy="548" r="3.125" fill="#FFFFFF" /><circle cx="1053" cy="548" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1062.75" y="548" dominant-baseline="middle">Frankfurter Tor</text></g>
+    <g data-station-id="samariterstrasse"><circle cx="1118" cy="613" r="3.125" fill="#FFFFFF" /><circle cx="1118" cy="613" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1127.75" y="613" dominant-baseline="middle">Samariterstraße</text></g>
+    <g data-station-id="frankfurter-allee"><circle cx="1183" cy="678" r="3.125" fill="#FFFFFF" /><circle cx="1183" cy="678" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1192.75" y="678" dominant-baseline="middle">Frankfurter Allee</text></g>
+    <g data-station-id="magdalenenstrasse"><circle cx="1248" cy="743" r="3.125" fill="#FFFFFF" /><circle cx="1248" cy="743" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1257.75" y="743" dominant-baseline="middle">Magdalenenstraße</text></g>
+    <g data-station-id="lichtenberg"><circle cx="1313" cy="808" r="3.125" fill="#FFFFFF" /><circle cx="1313" cy="808" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1322.75" y="808" dominant-baseline="middle">Lichtenberg</text></g>
+    <g data-station-id="friedrichsfelde"><circle cx="1378" cy="873" r="3.125" fill="#FFFFFF" /><circle cx="1378" cy="873" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1387.75" y="873" dominant-baseline="middle">Friedrichsfelde</text></g>
+    <g data-station-id="tierpark"><circle cx="1443" cy="808" r="3.125" fill="#FFFFFF" /><circle cx="1443" cy="808" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1452.75" y="808" dominant-baseline="middle">Tierpark</text></g>
+    <g data-station-id="biesdorf-sued"><circle cx="1508" cy="743" r="3.125" fill="#FFFFFF" /><circle cx="1508" cy="743" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1517.75" y="743" dominant-baseline="middle">Biesdorf-Süd</text></g>
+    <g data-station-id="elsterwerdaer-platz"><circle cx="1573" cy="678" r="3.125" fill="#FFFFFF" /><circle cx="1573" cy="678" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1582.75" y="678" dominant-baseline="middle">Elsterwerdaer Platz</text></g>
+    <g data-station-id="wuhletal"><circle cx="1638" cy="613" r="3.125" fill="#FFFFFF" /><circle cx="1638" cy="613" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1647.75" y="613" dominant-baseline="middle">Wuhletal</text></g>
+    <g data-station-id="kaulsdorf-nord"><circle cx="1703" cy="548" r="3.125" fill="#FFFFFF" /><circle cx="1703" cy="548" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1712.75" y="548" dominant-baseline="middle">Kaulsdorf-Nord</text></g>
+    <g data-station-id="kienberg"><circle cx="1768" cy="483" r="3.125" fill="#FFFFFF" /><circle cx="1768" cy="483" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1777.75" y="483" dominant-baseline="middle">Kienberg (Gärten der Welt)</text></g>
+    <g data-station-id="cottbusser-platz"><circle cx="1833" cy="418" r="3.125" fill="#FFFFFF" /><circle cx="1833" cy="418" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1842.75" y="418" dominant-baseline="middle">Cottbusser Platz</text></g>
+    <g data-station-id="hellersdorf"><circle cx="1898" cy="353" r="3.125" fill="#FFFFFF" /><circle cx="1898" cy="353" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1907.75" y="353" dominant-baseline="middle">Hellersdorf</text></g>
+    <g data-station-id="louis-lewin-strasse"><circle cx="1963" cy="288" r="3.125" fill="#FFFFFF" /><circle cx="1963" cy="288" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="1972.75" y="288" dominant-baseline="middle">Louis-Lewin-Straße</text></g>
+    <g data-station-id="hoenow"><circle cx="2028" cy="223" r="3.125" fill="#FFFFFF" /><circle cx="2028" cy="223" r="3.75" fill="none" stroke="#7F4E2D" stroke-width="1.25" />
+<text x="2037.75" y="223" dominant-baseline="middle">Hönow</text></g>
+    <g data-station-id="rosa-luxemburg-platz"><circle cx="708" cy="48" r="3.125" fill="#FFFFFF" /><circle cx="708" cy="48" r="3.75" fill="none" stroke="#DA421E" stroke-width="1.25" />
+<text x="717.75" y="48" dominant-baseline="middle">Rosa-Luxemburg-Platz</text></g>
+    <g data-station-id="klosterstrasse"><circle cx="708" cy="508" r="3.125" fill="#FFFFFF" /><circle cx="708" cy="508" r="3.75" fill="none" stroke="#DA421E" stroke-width="1.25" />
+<text x="717.75" y="508" dominant-baseline="middle">Klosterstraße</text></g>
+    <g data-station-id="weinmeisterstrasse"><circle cx="503" cy="48" r="3.125" fill="#FFFFFF" /><circle cx="503" cy="48" r="3.75" fill="none" stroke="#224F86" stroke-width="1.25" />
+<text x="512.75" y="48" dominant-baseline="middle">Weinmeisterstraße</text></g>
+    <g data-station-id="jannowitzbruecke"><circle cx="858" cy="538" r="3.125" fill="#FFFFFF" /><circle cx="858" cy="538" r="3.75" fill="none" stroke="#224F86" stroke-width="1.25" />
+<text x="867.75" y="538" dominant-baseline="middle">Jannowitzbrücke</text></g>
+    <g data-station-id="friedrichstrasse"><circle cx="383" cy="288" r="3.125" fill="#FFFFFF" /><circle cx="383" cy="288" r="3.75" fill="none" stroke="#7E4B84" stroke-width="1.25" />
+<text x="392.75" y="288" dominant-baseline="middle">Friedrichstraße</text></g>
+    <g data-station-id="stadtmitte"><circle cx="383" cy="738" r="3.125" fill="#FFFFFF" /><circle cx="383" cy="738" r="3.75" fill="none" stroke="#7E4B84" stroke-width="1.25" />
+<text x="392.75" y="738" dominant-baseline="middle">Stadtmitte</text></g>
+  </g>
+</svg>
