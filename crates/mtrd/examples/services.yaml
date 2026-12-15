@@ -1,0 +1,7 @@
+services:
+- id: red
+  line: red
+  patterns:
+  - id: eastbound
+    from: west
+    to: park

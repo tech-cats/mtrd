@@ -15,6 +15,8 @@ Files named `v1.md`, `v2.md`, and so on inside a design-note directory are
 revisions of that document. Their numbers are unrelated to the Cargo
 workspace/package version and must not be used to infer a release version.
 
+Define all dependencies in `[workspace.dependencies]` in the root `Cargo.toml`, even when only one crate uses them. In each member manifest, inherit only the dependencies it needs with `name.workspace = true` under `[dependencies]`, `[dev-dependencies]`, or `[build-dependencies]` as appropriate.
+
 ## Build, Test, and Development Commands
 
 - `cargo build --workspace` builds both crates.

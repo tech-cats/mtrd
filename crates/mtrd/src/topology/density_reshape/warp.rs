@@ -1035,7 +1035,7 @@ mod tests {
     use crate::MetroTopology;
 
     fn example() -> MetroTopology {
-        MetroTopology::from_yaml(include_str!("../../../examples/topology.yaml")).unwrap()
+        MetroTopology::from_yaml(include_str!("../../../examples/hk/topology.yaml")).unwrap()
     }
 
     #[test]

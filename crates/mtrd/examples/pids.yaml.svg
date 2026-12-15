@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="360" viewBox="0 0 1920 360" preserveAspectRatio="none" font-family="Noto Sans, sans-serif" text-anchor="middle">
+<rect width="1920" height="360" fill="white"/>
+<rect width="1920" height="88" fill="#142237"/>
+<rect width="540" height="88" fill="#E53935"/>
+<path d="M540 88 V360" stroke="#D3DAE3" stroke-width="3"/>
+<text x="270" y="59" font-size="43.00" font-weight="700" fill="black">Red Line</text>
+<text x="1230" y="59" font-size="43.00" font-weight="700" fill="white">Terminus: Park</text>
+<g id="information" text-anchor="start"><text x="36" y="145" font-size="28.00" font-weight="500" fill="#536378">Next Station</text>
+<text x="36" y="210" font-size="55.00" font-weight="700" fill="#142237">Central</text>
+<g id="interchanges"><text x="36" y="265" font-size="23.00" font-weight="500" fill="#536378">Interchange for</text>
+<g text-anchor="middle"><rect x="36" y="279" rx="6" width="177.98999999999998" height="48" fill="#1976D2"/><text x="124.99499999999999" y="312" font-size="29.00" font-weight="700" fill="white">Blue Line</text>
+</g></g></g><g id="route"><g class="current" fill="none" stroke="#E53935" stroke-width="8" stroke-linejoin="round"><path d="M819.6666666666667 170 l14 14 -14 14"/><path d="M849.6666666666667 170 l14 14 -14 14"/><path d="M879.6666666666667 170 l14 14 -14 14"/><path d="M909.6666666666667 170 l14 14 -14 14"/><path d="M939.6666666666667 170 l14 14 -14 14"/><path d="M969.6666666666667 170 l14 14 -14 14"/><path d="M999.6666666666667 170 l14 14 -14 14"/><path d="M1029.6666666666667 170 l14 14 -14 14"/><path d="M1059.6666666666667 170 l14 14 -14 14"/><path d="M1089.6666666666667 170 l14 14 -14 14"/><path d="M1119.6666666666667 170 l14 14 -14 14"/><path d="M1149.6666666666667 170 l14 14 -14 14"/><path d="M1179.6666666666667 170 l14 14 -14 14"/></g><path class="future" d="M1230 184 H1676.6666666666667" stroke="#E53935" stroke-width="10"/><circle cx="783.3333333333334" cy="184" r="13" fill="white" stroke="#AAAAAA" stroke-width="7"/><text x="783.3333333333334" y="259" font-size="29.00" font-weight="500" fill="#AAAAAA">West</text>
+<circle cx="1230" cy="184" r="20" fill="#E53935" stroke="#E53935" stroke-width="7"/><text x="1230" y="259" font-size="29.00" font-weight="700" fill="#142237">Central</text>
+<circle cx="1676.6666666666667" cy="184" r="13" fill="white" stroke="#E53935" stroke-width="7"/><text x="1676.6666666666667" y="259" font-size="29.00" font-weight="500" fill="#142237">Park</text>
+</g></svg>

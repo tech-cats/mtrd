@@ -1,0 +1,739 @@
+options:
+  background:
+    color: '#FFFFFF'
+  coordinates:
+    type: cartesian
+    axes: r-d
+  labels:
+    hidden: false
+  languages:
+    set:
+    - en
+    - zh-hk
+    primary: en
+  lines:
+    width: 5.0
+  scale: 1.0
+  stations:
+    common:
+      fill:
+        diameter: 6.25
+        color:
+          type: unified
+          value: '#FFFFFF'
+      stroke:
+        width: 1.25
+        alignment: outside
+        color:
+          type: follow-line
+    interchange:
+      fill:
+        width: 7.5
+        color: '#FFFFFF'
+      stroke:
+        width: 1.25
+        alignment: outside
+        color: '#000000'
+stations:
+- id: ADM
+  names:
+    en: [Admiralty]
+    zh-hk: [金鐘]
+  position: [755.0, 1370.0]
+- id: EXC
+  names:
+    en: [Exhibition Centre]
+    zh-hk: [會展]
+  position: [865.0, 1260.0]
+- id: HUH
+  names:
+    en: [Hung Hom]
+    zh-hk: [紅磡]
+  position: [865.0, 1160.0]
+- id: MKK
+  names:
+    en: [Mong Kok East]
+    zh-hk: [旺角東]
+  position: [800.0, 835.0]
+- id: KOT
+  names:
+    en: [Kowloon Tong]
+    zh-hk: [九龍塘]
+  position: [800.0, 520.0]
+- id: TAW
+  names:
+    en: [Tai Wai]
+    zh-hk: [大圍]
+  position: [800.0, 450.0]
+- id: SHT
+  names:
+    en: [Sha Tin]
+    zh-hk: [沙田]
+  position: [670.0, 340.0]
+- id: FOT
+  names:
+    en: [Fo Tan]
+    zh-hk: [火炭]
+  position: [610.0, 280.0]
+- id: UNI
+  names:
+    en: [University]
+    zh-hk: [大學]
+  position: [670.0, 220.0]
+- id: TAP
+  names:
+    en: [Tai Po Market]
+    zh-hk: [大埔墟]
+  position: [670.0, 180.0]
+- id: TWO
+  names:
+    en: [Tai Wo]
+    zh-hk: [太和]
+  position: [670.0, 140.0]
+- id: FAN
+  names:
+    en: [Fanling]
+    zh-hk: [粉嶺]
+  position: [670.0, 100.0]
+- id: SHS
+  names:
+    en: [Sheung Shui]
+    zh-hk: [上水]
+  position: [670.0, 60.0]
+- id: LOW
+  names:
+    en: [Lo Wu]
+    zh-hk: [羅湖]
+  position: [765.0, 0.0]
+- id: RAC
+  names:
+    en: [Racecourse]
+    zh-hk: [馬場]
+  position: [730.0, 280.0]
+- id: LMC
+  names:
+    en: [Lok Ma Chau]
+    zh-hk: [落馬洲]
+  position: [570.0, 0.0]
+- id: WKS
+  names:
+    en: [Wu Kai Sha]
+    zh-hk: [烏溪沙]
+  position: [1225.0, 25.0]
+- id: MOS
+  names:
+    en: [Ma On Shan]
+    zh-hk: [馬鞍山]
+  position: [1175.0, 75.0]
+- id: HEO
+  names:
+    en: [Heng On]
+    zh-hk: [恆安]
+  position: [1125.0, 125.0]
+- id: TSH
+  names:
+    en: [Tai Shui Hang]
+    zh-hk: [大水坑]
+  position: [1075.0, 175.0]
+- id: SHM
+  names:
+    en: [Shek Mun]
+    zh-hk: [石門]
+  position: [1025.0, 225.0]
+- id: CIO
+  names:
+    en: [City One]
+    zh-hk: [第一城]
+  position: [975.0, 275.0]
+- id: STW
+  names:
+    en: [Sha Tin Wai]
+    zh-hk: [沙田圍]
+  position: [925.0, 325.0]
+- id: CKT
+  names:
+    en: [Che Kung Temple]
+    zh-hk: [車公廟]
+  position: [875.0, 375.0]
+- id: HIK
+  names:
+    en: [Hin Keng]
+    zh-hk: [顯徑]
+  position: [964.0, 546.0]
+- id: DIH
+  names:
+    en: [Diamond Hill]
+    zh-hk: [鑽石山]
+  position: [1140.0, 630.0]
+- id: KAT
+  names:
+    en: [Kai Tak]
+    zh-hk: [啟德]
+  position: [1140.0, 700.0]
+- id: SUW
+  names:
+    en: [Sung Wong Toi]
+    zh-hk: [宋皇臺]
+  position: [1140.0, 760.0]
+- id: TKW
+  names:
+    en: [To Kwa Wan]
+    zh-hk: [土瓜灣]
+  position: [1140.0, 893.0]
+- id: HOM
+  names:
+    en: [Ho Man Tin]
+    zh-hk: [何文田]
+  position: [980.0, 1070.0]
+- id: ETS
+  names:
+    en: [East Tsim Sha Tsui]
+    zh-hk: [尖東]
+  position: [725.0, 1265.0]
+- id: AUS
+  names:
+    en: [Austin]
+    zh-hk: [柯士甸]
+  position: [490.0, 805.0]
+- id: NAC
+  names:
+    en: [Nam Cheong]
+    zh-hk: [南昌]
+  position: [395.0, 670.0]
+- id: MEF
+  names:
+    en: [Mei Foo]
+    zh-hk: [美孚]
+  position: [380.0, 485.0]
+- id: TWW
+  names:
+    en: [Tsuen Wan West]
+    zh-hk: [荃灣西]
+  position: [280.0, 385.0]
+- id: KSR
+  names:
+    en: [Kam Sheung Road]
+    zh-hk: [錦上路]
+  position: [210.0, 315.0]
+- id: YUL
+  names:
+    en: [Yuen Long]
+    zh-hk: [元朗]
+  position: [150.0, 265.0]
+- id: LOP
+  names:
+    en: [Long Ping]
+    zh-hk: [朗屏]
+  position: [80.0, 195.0]
+- id: TIS
+  names:
+    en: [Tin Shui Wai]
+    zh-hk: [天水圍]
+  position: [10.0, 125.0]
+- id: SIH
+  names:
+    en: [Siu Hong]
+    zh-hk: [兆康]
+  position: [10.0, 215.0]
+- id: TUM
+  names:
+    en: [Tuen Mun]
+    zh-hk: [屯門]
+  position: [10.0, 305.0]
+- id: WHA
+  names:
+    en: [Whampoa]
+    zh-hk: [黃埔]
+  position: [1100.0, 1170.0]
+- id: YMT
+  names:
+    en: [Yau Ma Tei]
+    zh-hk: [油麻地]
+  position: [600.0, 770.0]
+- id: MOK
+  names:
+    en: [Mong Kok]
+    zh-hk: [旺角]
+  position: [600.0, 725.0]
+- id: PRE
+  names:
+    en: [Prince Edward]
+    zh-hk: [太子]
+  position: [600.0, 685.0]
+- id: SKM
+  names:
+    en: [Shek Kip Mei]
+    zh-hk: [石硤尾]
+  position: [690.0, 610.0]
+- id: LOF
+  names:
+    en: [Lok Fu]
+    zh-hk: [樂富]
+  position: [885.0, 630.0]
+- id: WTS
+  names:
+    en: [Wong Tai Sin]
+    zh-hk: [黃大仙]
+  position: [970.0, 745.0]
+- id: CHH
+  names:
+    en: [Choi Hung]
+    zh-hk: [彩虹]
+  position: [1240.0, 710.0]
+- id: KOB
+  names:
+    en: [Kowloon Bay]
+    zh-hk: [九龍灣]
+  position: [1345.0, 795.0]
+- id: NTK
+  names:
+    en: [Ngau Tau Kok]
+    zh-hk: [牛頭角]
+  position: [1420.0, 855.0]
+- id: KWT
+  names:
+    en: [Kwun Tong]
+    zh-hk: [觀塘]
+  position: [1500.0, 935.0]
+- id: LAT
+  names:
+    en: [Lam Tin]
+    zh-hk: [藍田]
+  position: [1580.0, 1015.0]
+- id: YAT
+  names:
+    en: [Yau Tong]
+    zh-hk: [油塘]
+  position: [1660.0, 1095.0]
+- id: TIK
+  names:
+    en: [Tiu Keng Leng]
+    zh-hk: [調景嶺]
+  position: [1740.0, 1015.0]
+- id: CEN
+  names:
+    en: [Central]
+    zh-hk: [中環]
+  position: [530.0, 1540.0]
+- id: TST
+  names:
+    en: [Tsim Sha Tsui]
+    zh-hk: [尖沙咀]
+  position: [475.0, 1100.0]
+- id: JOR
+  names:
+    en: [Jordan]
+    zh-hk: [佐敦]
+  position: [575.0, 865.0]
+- id: SSP
+  names:
+    en: [Sham Shui Po]
+    zh-hk: [深水埗]
+  position: [545.0, 635.0]
+- id: CSW
+  names:
+    en: [Cheung Sha Wan]
+    zh-hk: [長沙灣]
+  position: [490.0, 585.0]
+- id: LCK
+  names:
+    en: [Lai Chi Kok]
+    zh-hk: [荔枝角]
+  position: [435.0, 535.0]
+- id: LAK
+  names:
+    en: [Lai King]
+    zh-hk: [荔景]
+  position: [280.0, 550.0]
+- id: KWF
+  names:
+    en: [Kwai Fong]
+    zh-hk: [葵芳]
+  position: [490.0, 405.0]
+- id: KWH
+  names:
+    en: [Kwai Hing]
+    zh-hk: [葵興]
+  position: [490.0, 345.0]
+- id: TWH
+  names:
+    en: [Tai Wo Hau]
+    zh-hk: [大窩口]
+  position: [490.0, 285.0]
+- id: TSW
+  names:
+    en: [Tsuen Wan]
+    zh-hk: [荃灣]
+  position: [490.0, 225.0]
+- id: KET
+  names:
+    en: [Kennedy Town]
+    zh-hk: [堅尼地城]
+  position: [50.0, 1060.0]
+- id: HKU
+  names:
+    en: [HKU]
+    zh-hk: [香港大學]
+  position: [170.0, 1180.0]
+- id: SYP
+  names:
+    en: [Sai Ying Pun]
+    zh-hk: [西營盤]
+  position: [290.0, 1300.0]
+- id: SHW
+  names:
+    en: [Sheung Wan]
+    zh-hk: [上環]
+  position: [410.0, 1420.0]
+- id: WAC
+  names:
+    en: [Wan Chai]
+    zh-hk: [灣仔]
+  position: [850.0, 1465.0]
+- id: CAB
+  names:
+    en: [Causeway Bay]
+    zh-hk: [銅鑼灣]
+  position: [945.0, 1560.0]
+- id: TIH
+  names:
+    en: [Tin Hau]
+    zh-hk: [天后]
+  position: [1040.0, 1655.0]
+- id: FOH
+  names:
+    en: [Fortress Hill]
+    zh-hk: [炮台山]
+  position: [1135.0, 1560.0]
+- id: NOP
+  names:
+    en: [North Point]
+    zh-hk: [北角]
+  position: [1230.0, 1465.0]
+- id: QUB
+  names:
+    en: [Quarry Bay]
+    zh-hk: [鰂魚涌]
+  position: [1325.0, 1370.0]
+- id: TAK
+  names:
+    en: [Tai Koo]
+    zh-hk: [太古]
+  position: [1420.0, 1465.0]
+- id: SWH
+  names:
+    en: [Sai Wan Ho]
+    zh-hk: [西灣河]
+  position: [1515.0, 1560.0]
+- id: SKW
+  names:
+    en: [Shau Kei Wan]
+    zh-hk: [筲箕灣]
+  position: [1610.0, 1655.0]
+- id: HFC
+  names:
+    en: [Heng Fa Chuen]
+    zh-hk: [杏花邨]
+  position: [1705.0, 1750.0]
+- id: CHW
+  names:
+    en: [Chai Wan]
+    zh-hk: [柴灣]
+  position: [1800.0, 1845.0]
+- id: OCP
+  names:
+    en: [Ocean Park]
+    zh-hk: [海洋公園]
+  position: [755.0, 1480.0]
+- id: WCH
+  names:
+    en: [Wong Chuk Hang]
+    zh-hk: [黃竹坑]
+  position: [705.0, 1530.0]
+- id: LET
+  names:
+    en: [Lei Tung]
+    zh-hk: [利東]
+  position: [655.0, 1580.0]
+- id: SOH
+  names:
+    en: [South Horizons]
+    zh-hk: [海怡半島]
+  position: [605.0, 1630.0]
+- id: TKO
+  names:
+    en: [Tseung Kwan O]
+    zh-hk: [將軍澳]
+  position: [1820.0, 935.0]
+- id: HAH
+  names:
+    en: [Hang Hau]
+    zh-hk: [坑口]
+  position: [1820.0, 860.0]
+- id: POA
+  names:
+    en: [Po Lam]
+    zh-hk: [寶琳]
+  position: [1820.0, 785.0]
+- id: LHP
+  names:
+    en: [LOHAS Park]
+    zh-hk: [康城]
+  position: [1900.0, 1015.0]
+- id: HOK
+  names:
+    en: [Hong Kong]
+    zh-hk: [香港]
+  position: [330.0, 1070.0]
+- id: KOW
+  names:
+    en: [Kowloon]
+    zh-hk: [九龍]
+  position: [310.0, 920.0]
+- id: OLY
+  names:
+    en: [Olympic]
+    zh-hk: [奧運]
+  position: [335.0, 790.0]
+- id: TSY
+  names:
+    en: [Tsing Yi]
+    zh-hk: [青衣]
+  position: [165.0, 672.0]
+- id: SUN
+  names:
+    en: [Sunny Bay]
+    zh-hk: [欣澳]
+  position: [80.0, 757.0]
+- id: TUC
+  names:
+    en: [Tung Chung]
+    zh-hk: [東涌]
+  position: [0.0, 837.0]
+- id: AIR
+  names:
+    en: [Airport]
+    zh-hk: [機場]
+  position: [90.0, 597.0]
+- id: AWE
+  names:
+    en: [AsiaWorld-Expo]
+    zh-hk: [博覽館]
+  position: [15.0, 522.0]
+- id: DIS
+  names:
+    en: [Disneyland Resort]
+    zh-hk: [迪士尼]
+  position: [95.0, 849.0]
+lines:
+- id: EAL
+  names:
+    en: [East Rail Line]
+    zh-hk: [東鐵綫]
+  color: '#5EB6E4'
+  paths:
+  - stations:
+    - ADM
+    - EXC
+    - HUH
+    - MKK
+    - KOT
+    - TAW
+    - SHT
+    - FOT
+    - UNI
+    - TAP
+    - TWO
+    - FAN
+    - SHS
+    - LOW
+    closed: false
+  - stations:
+    - SHT
+    - RAC
+    - UNI
+    closed: false
+  - stations:
+    - SHS
+    - LMC
+    closed: false
+- id: TML
+  names:
+    en: [Tuen Ma Line]
+    zh-hk: [屯馬綫]
+  color: '#9A3B26'
+  paths:
+  - stations:
+    - WKS
+    - MOS
+    - HEO
+    - TSH
+    - SHM
+    - CIO
+    - STW
+    - CKT
+    - TAW
+    - HIK
+    - DIH
+    - KAT
+    - SUW
+    - TKW
+    - HOM
+    - HUH
+    - ETS
+    - AUS
+    - NAC
+    - MEF
+    - TWW
+    - KSR
+    - YUL
+    - LOP
+    - TIS
+    - SIH
+    - TUM
+    closed: false
+- id: KTL
+  names:
+    en: [Kwun Tong Line]
+    zh-hk: [觀塘綫]
+  color: '#00AB4E'
+  paths:
+  - stations:
+    - WHA
+    - HOM
+    - YMT
+    - MOK
+    - PRE
+    - SKM
+    - KOT
+    - LOF
+    - WTS
+    - DIH
+    - CHH
+    - KOB
+    - NTK
+    - KWT
+    - LAT
+    - YAT
+    - TIK
+    closed: false
+- id: TWL
+  names:
+    en: [Tsuen Wan Line]
+    zh-hk: [荃灣綫]
+  color: '#ED1D24'
+  paths:
+  - stations:
+    - CEN
+    - ADM
+    - TST
+    - JOR
+    - YMT
+    - MOK
+    - PRE
+    - SSP
+    - CSW
+    - LCK
+    - MEF
+    - LAK
+    - KWF
+    - KWH
+    - TWH
+    - TSW
+    closed: false
+- id: ISL
+  names:
+    en: [Island Line]
+    zh-hk: [港島綫]
+  color: '#007DC5'
+  paths:
+  - stations:
+    - KET
+    - HKU
+    - SYP
+    - SHW
+    - CEN
+    - ADM
+    - WAC
+    - CAB
+    - TIH
+    - FOH
+    - NOP
+    - QUB
+    - TAK
+    - SWH
+    - SKW
+    - HFC
+    - CHW
+    closed: false
+- id: SIL
+  names:
+    en: [South Island Line]
+    zh-hk: [南港島綫]
+  color: '#BAC429'
+  paths:
+  - stations:
+    - ADM
+    - OCP
+    - WCH
+    - LET
+    - SOH
+    closed: false
+- id: TKL
+  names:
+    en: [Tseung Kwan O Line]
+    zh-hk: [將軍澳綫]
+  color: '#7D499D'
+  paths:
+  - stations:
+    - NOP
+    - QUB
+    - YAT
+    - TIK
+    - TKO
+    - HAH
+    - POA
+    closed: false
+  - stations:
+    - TKO
+    - LHP
+    closed: false
+- id: TCL
+  names:
+    en: [Tung Chung Line]
+    zh-hk: [東涌綫]
+  color: '#F7943E'
+  paths:
+  - stations:
+    - HOK
+    - KOW
+    - OLY
+    - NAC
+    - LAK
+    - TSY
+    - SUN
+    - TUC
+    closed: false
+- id: AEL
+  names:
+    en: [Airport Express]
+    zh-hk: [機場快綫]
+  color: '#00888A'
+  paths:
+  - stations:
+    - HOK
+    - KOW
+    - TSY
+    - AIR
+    - AWE
+    closed: false
+- id: DRL
+  names:
+    en: [Disneyland Resort Line]
+    zh-hk: [迪士尼綫]
+  color: '#F173AC'
+  paths:
+  - stations:
+    - SUN
+    - DIS
+    closed: false

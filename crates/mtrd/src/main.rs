@@ -7,8 +7,9 @@ use clap::{ArgAction, Parser, Subcommand, ValueEnum};
 use thiserror::Error;
 
 use mtrd::{
-    MetroTopology, SchematicManifest, SchematicRenderError, TopologyRenderError,
-    render_schematic_svg, render_topology_svg, validate_schematic, validate_topology,
+    MetroTopology, PidsManifest, PidsRenderError, SchematicManifest, SchematicRenderError,
+    ServiceError, ServiceManifest, TopologyRenderError, render_pids_svg, render_schematic_svg,
+    render_topology_svg, resolve_services, validate_schematic, validate_topology,
 };
 
 #[derive(Debug, Parser)]
@@ -22,7 +23,7 @@ struct Cli {
 enum Command {
     /// Print an example manifest as YAML.
     Example {
-        /// Manifest type: topology (t/topo) or schematic (s).
+        /// Manifest type: topology (t/topo), schematic (s), services or pids.
         #[arg(value_name = "TYPE")]
         kind: ExampleKind,
     },
@@ -37,7 +38,7 @@ enum Command {
         output: PathBuf,
     },
 
-    /// Check whether a topology or schematic manifest is valid.
+    /// Validate a topology, schematic or service catalogue.
     Check {
         /// Print canonical YAML (-v) or detailed debug output (-vv).
         #[arg(short = 'v', action = ArgAction::Count)]
@@ -47,7 +48,7 @@ enum Command {
         #[arg(
             short = 't',
             long,
-            required_unless_present = "schematic",
+            required_unless_present_any = ["schematic", "services"],
             conflicts_with = "schematic"
         )]
         topology: bool,
@@ -56,10 +57,14 @@ enum Command {
         #[arg(
             short = 's',
             long,
-            required_unless_present = "topology",
+            required_unless_present_any = ["topology", "services"],
             conflicts_with = "topology"
         )]
         schematic: bool,
+
+        /// Validate the service input against this topology.
+        #[arg(long, value_name = "TOPOLOGY", conflicts_with_all = ["topology", "schematic"])]
+        services: Option<PathBuf>,
 
         /// Metro manifest file to check.
         input: PathBuf,
@@ -72,7 +77,7 @@ enum Command {
         #[arg(
             short = 't',
             long,
-            required_unless_present = "schematic",
+            required_unless_present_any = ["schematic", "pids"],
             conflicts_with = "schematic"
         )]
         topology: bool,
@@ -81,10 +86,20 @@ enum Command {
         #[arg(
             short = 's',
             long,
-            required_unless_present = "topology",
+            required_unless_present_any = ["topology", "pids"],
             conflicts_with = "topology"
         )]
         schematic: bool,
+
+        /// Render a PIDS input using a topology and service catalogue.
+        #[arg(
+            long,
+            value_names = ["TOPOLOGY", "SERVICES"],
+            num_args = 2,
+            action = ArgAction::Set,
+            conflicts_with_all = ["topology", "schematic"]
+        )]
+        pids: Option<Vec<PathBuf>>,
 
         /// SVG destination (defaults to <input path>.svg).
         #[arg(short = 'o', long, value_name = "FILE", conflicts_with = "timestamp")]
@@ -105,6 +120,8 @@ enum ExampleKind {
     Topology,
     #[value(alias = "s")]
     Schematic,
+    Services,
+    Pids,
 }
 
 const TOPOLOGY_EXAMPLE: &str = include_str!("../examples/topology.yaml");
@@ -185,6 +202,15 @@ enum CliError {
     #[error("invalid metro topology: {0}")]
     InvalidTopology(TopologyRenderError),
 
+    #[error("invalid service catalogue: {0}")]
+    InvalidServices(#[from] ServiceError),
+
+    #[error("failed to render PIDS: {0}")]
+    RenderPids(#[from] PidsRenderError),
+
+    #[error("SVG output would overwrite an input manifest")]
+    OverwriteInput,
+
     #[error("failed to render schematic: {0}")]
     RenderSchematic(#[from] SchematicRenderError),
 
@@ -223,7 +249,19 @@ fn run(cli: Cli) -> Result<String, CliError> {
             verbose,
             topology,
             schematic,
+            services,
         } => {
+            if let Some(network) = services {
+                let topology = read_manifest(&network, Format::from_path(&network)?)?;
+                let catalogue: ServiceManifest = read_manifest(&input, Format::from_path(&input)?)?;
+                resolve_services(&topology, &catalogue)?;
+                return match verbose {
+                    0 => Ok(format!("{}: valid", input.display())),
+                    1 => catalogue.to_yaml().map_err(CliError::SerializeYaml),
+                    2 => Ok(format!("{catalogue:#?}")),
+                    _ => Err(CliError::ExcessiveVerbosity),
+                };
+            }
             let kind = if topology {
                 debug_assert!(!schematic);
                 ManifestKind::Topology
@@ -236,12 +274,15 @@ fn run(cli: Cli) -> Result<String, CliError> {
         Command::Render {
             topology,
             schematic,
+            pids,
             output,
             timestamp,
             input,
         } => {
+            if let Some([network, services]) = pids.as_deref() {
+                return render_pids(network, services, &input, output.as_deref(), timestamp);
+            }
             let kind = if topology {
-                debug_assert!(!schematic);
                 ManifestKind::Topology
             } else {
                 debug_assert!(schematic);
@@ -254,6 +295,8 @@ fn run(cli: Cli) -> Result<String, CliError> {
 
 fn example(kind: ExampleKind) -> &'static str {
     match kind {
+        ExampleKind::Services => include_str!("../examples/services.yaml"),
+        ExampleKind::Pids => include_str!("../examples/pids.yaml"),
         ExampleKind::Topology => TOPOLOGY_EXAMPLE,
         ExampleKind::Schematic => SCHEMATIC_EXAMPLE,
     }
@@ -271,21 +314,51 @@ fn render(
     }
 }
 
+fn render_pids(
+    network: &Path,
+    services: &Path,
+    input: &Path,
+    output: Option<&Path>,
+    timestamp: bool,
+) -> Result<String, CliError> {
+    let topology: MetroTopology = read_manifest(network, Format::from_path(network)?)?;
+    let catalogue = read_manifest(services, Format::from_path(services)?)?;
+    let pids: PidsManifest = read_manifest(input, Format::from_path(input)?)?;
+    let svg = render_pids_svg(&topology, &catalogue, &pids)?;
+    let output = render_output_path(input, output, timestamp)?;
+    if [input, network, services]
+        .iter()
+        .any(|path| same_file(path, &output))
+    {
+        return Err(CliError::OverwriteInput);
+    }
+    write_svg(output, svg)
+}
+
+// A different output path can still point to an input through a symbolic or hard link.
+#[cfg(unix)]
+fn same_file(input: &Path, output: &Path) -> bool {
+    use std::os::unix::fs::MetadataExt;
+
+    matches!((input.metadata(),output.metadata()), (Ok(a),Ok(b)) if a.dev()==b.dev() && a.ino()==b.ino())
+}
+
+#[cfg(not(unix))]
+fn same_file(input: &Path, output: &Path) -> bool {
+    matches!((input.canonicalize(),output.canonicalize()),(Ok(a),Ok(b)) if a==b)
+}
+
 fn render_topology(
     input: &Path,
     output: Option<&Path>,
     timestamp: bool,
 ) -> Result<String, CliError> {
     let format = Format::from_path(input)?;
-    let topology = read_topology(input, format)?;
+    let topology: MetroTopology = read_manifest(input, format)?;
     let svg = render_topology_svg(&topology)?;
     let output = render_output_path(input, output, timestamp)?;
 
-    fs::write(&output, svg).map_err(|source| CliError::Write {
-        path: output.clone(),
-        source,
-    })?;
-    Ok(output.display().to_string())
+    write_svg(output, svg)
 }
 
 fn render_schematic(
@@ -294,10 +367,14 @@ fn render_schematic(
     timestamp: bool,
 ) -> Result<String, CliError> {
     let format = Format::from_path(input)?;
-    let schematic = read_schematic(input, format)?;
+    let schematic: SchematicManifest = read_manifest(input, format)?;
     let svg = render_schematic_svg(&schematic)?;
     let output = render_output_path(input, output, timestamp)?;
 
+    write_svg(output, svg)
+}
+
+fn write_svg(output: PathBuf, svg: String) -> Result<String, CliError> {
     fs::write(&output, svg).map_err(|source| CliError::Write {
         path: output.clone(),
         source,
@@ -337,7 +414,7 @@ fn convert(input: &Path, output: &Path) -> Result<(), CliError> {
         }));
     }
 
-    let topology = read_topology(input, input_format)?;
+    let topology: MetroTopology = read_manifest(input, input_format)?;
     let mut encoded = serialize_topology(&topology, output_format)?;
     if !encoded.ends_with('\n') {
         encoded.push('\n');
@@ -354,7 +431,7 @@ fn check(input: &Path, verbose: u8, kind: ManifestKind) -> Result<String, CliErr
 
     match kind {
         ManifestKind::Topology => {
-            let topology = read_topology(input, format)?;
+            let topology: MetroTopology = read_manifest(input, format)?;
             validate_topology(&topology).map_err(CliError::InvalidTopology)?;
 
             match verbose {
@@ -365,7 +442,7 @@ fn check(input: &Path, verbose: u8, kind: ManifestKind) -> Result<String, CliErr
             }
         }
         ManifestKind::Schematic => {
-            let schematic = read_schematic(input, format)?;
+            let schematic: SchematicManifest = read_manifest(input, format)?;
             validate_schematic(&schematic).map_err(CliError::InvalidSchematic)?;
 
             match verbose {
@@ -378,43 +455,24 @@ fn check(input: &Path, verbose: u8, kind: ManifestKind) -> Result<String, CliErr
     }
 }
 
-fn read_topology(path: &Path, format: Format) -> Result<MetroTopology, CliError> {
+fn read_manifest<T: serde::de::DeserializeOwned>(
+    path: &Path,
+    format: Format,
+) -> Result<T, CliError> {
     let contents = fs::read_to_string(path).map_err(|source| CliError::Read {
         path: path.to_path_buf(),
         source,
     })?;
 
     match format {
-        Format::Yaml => MetroTopology::from_yaml(&contents).map_err(|source| CliError::ParseYaml {
+        Format::Yaml => serde_yaml::from_str(&contents).map_err(|source| CliError::ParseYaml {
             path: path.to_path_buf(),
             source,
         }),
-        Format::Json => MetroTopology::from_json(&contents).map_err(|source| CliError::ParseJson {
+        Format::Json => serde_json::from_str(&contents).map_err(|source| CliError::ParseJson {
             path: path.to_path_buf(),
             source,
         }),
-    }
-}
-
-fn read_schematic(path: &Path, format: Format) -> Result<SchematicManifest, CliError> {
-    let contents = fs::read_to_string(path).map_err(|source| CliError::Read {
-        path: path.to_path_buf(),
-        source,
-    })?;
-
-    match format {
-        Format::Yaml => {
-            SchematicManifest::from_yaml(&contents).map_err(|source| CliError::ParseYaml {
-                path: path.to_path_buf(),
-                source,
-            })
-        }
-        Format::Json => {
-            SchematicManifest::from_json(&contents).map_err(|source| CliError::ParseJson {
-                path: path.to_path_buf(),
-                source,
-            })
-        }
     }
 }
 
@@ -568,6 +626,8 @@ lines:
             ("topology", ExampleKind::Topology),
             ("s", ExampleKind::Schematic),
             ("schematic", ExampleKind::Schematic),
+            ("services", ExampleKind::Services),
+            ("pids", ExampleKind::Pids),
         ] {
             let cli = Cli::try_parse_from(["mtrd", "example", value]).unwrap();
             assert!(matches!(cli.command, Command::Example { kind } if kind == expected));
@@ -581,6 +641,8 @@ lines:
         let topology = MetroTopology::from_yaml(example(ExampleKind::Topology)).unwrap();
         let schematic = SchematicManifest::from_yaml(example(ExampleKind::Schematic)).unwrap();
 
+        let catalogue = ServiceManifest::from_yaml(example(ExampleKind::Services)).unwrap();
+        assert_eq!(catalogue.to_yaml().unwrap(), example(ExampleKind::Services));
         assert_eq!(topology.to_yaml().unwrap(), example(ExampleKind::Topology));
         assert_eq!(
             schematic.to_yaml().unwrap(),
@@ -645,6 +707,7 @@ lines:
                 output: Some(output),
                 timestamp: false,
                 input,
+                pids: None,
             } if output == Path::new("topology.svg") && input == Path::new("topology.yaml")
         ));
 
@@ -665,6 +728,7 @@ lines:
                 output: Some(output),
                 timestamp: false,
                 input,
+                pids: None,
             } if output == Path::new("topology.svg") && input == Path::new("topology.yaml")
         ));
 
@@ -677,6 +741,7 @@ lines:
                 output: None,
                 timestamp: true,
                 input,
+                pids: None,
             } if input == Path::new("topology.yaml")
         ));
     }
@@ -950,5 +1015,113 @@ lines:
 
         fs::remove_file(input).unwrap();
         fs::remove_file(expected).unwrap();
+    }
+
+    #[test]
+    fn checks_services_against_a_separate_topology() {
+        let network = temporary_path("yaml");
+        let input = temporary_path("json");
+        fs::write(&network, TOPOLOGY_EXAMPLE).unwrap();
+        let services = ServiceManifest::from_yaml(example(ExampleKind::Services)).unwrap();
+        let json = services.to_json().unwrap();
+        fs::write(&input, &json).unwrap();
+        let args = [
+            "mtrd",
+            "check",
+            "--services",
+            network.to_str().unwrap(),
+            input.to_str().unwrap(),
+        ];
+        assert_eq!(
+            run(Cli::try_parse_from(args).unwrap()).unwrap(),
+            format!("{}: valid", input.display())
+        );
+        assert_eq!(
+            run(Cli::try_parse_from(args.into_iter().chain(["-v"])).unwrap()).unwrap(),
+            example(ExampleKind::Services)
+        );
+        for flag in ["-t", "-s"] {
+            assert!(Cli::try_parse_from(args.into_iter().chain([flag])).is_err());
+        }
+        assert!(Cli::try_parse_from(&args[..4]).is_err());
+        fs::write(&input, json.replace("west", "missing")).unwrap();
+        assert!(matches!(
+            run(Cli::try_parse_from(args).unwrap()),
+            Err(CliError::InvalidServices(_))
+        ));
+        fs::remove_file(network).unwrap();
+        fs::remove_file(input).unwrap();
+    }
+
+    #[test]
+    fn pids_requires_three_files_and_excludes_other_render_modes() {
+        for args in [
+            vec!["--pids", "screen.yaml"],
+            vec!["--pids", "map.yaml", "screen.yaml"],
+            vec!["--pids", "map.yaml", "services.yaml", "-t", "screen.yaml"],
+            vec!["-s", "--pids", "map.yaml", "services.yaml", "screen.yaml"],
+            vec![
+                "--pids",
+                "map.yaml",
+                "services.yaml",
+                "screen.yaml",
+                "-o",
+                "out.svg",
+                "-T",
+            ],
+        ] {
+            assert!(Cli::try_parse_from(["mtrd", "render"].into_iter().chain(args)).is_err());
+        }
+    }
+
+    #[test]
+    fn renders_pids_with_mixed_formats_and_protects_inputs() {
+        let services = temporary_path("yaml");
+        fs::write(&services, example(ExampleKind::Services)).unwrap();
+        let network = temporary_path("json");
+        let screen = temporary_path("yaml");
+        fs::write(
+            &network,
+            MetroTopology::from_yaml(TOPOLOGY_EXAMPLE)
+                .unwrap()
+                .to_json()
+                .unwrap(),
+        )
+        .unwrap();
+        fs::write(&screen, example(ExampleKind::Pids)).unwrap();
+        let args = [
+            "mtrd",
+            "render",
+            "--pids",
+            network.to_str().unwrap(),
+            services.to_str().unwrap(),
+            screen.to_str().unwrap(),
+        ];
+        let output = render_output_path(&screen, None, false).unwrap();
+        assert_eq!(
+            run(Cli::try_parse_from(args).unwrap()).unwrap(),
+            output.display().to_string()
+        );
+        assert_eq!(
+            fs::read_to_string(&output).unwrap(),
+            include_str!("../examples/pids.yaml.svg")
+        );
+        for file in [&network, &services, &screen] {
+            let cli = Cli::try_parse_from(args.into_iter().chain(["-o", file.to_str().unwrap()]))
+                .unwrap();
+            assert!(matches!(run(cli), Err(CliError::OverwriteInput)));
+        }
+        #[cfg(unix)]
+        {
+            let link = temporary_path("svg");
+            fs::hard_link(&services, &link).unwrap();
+            let cli = Cli::try_parse_from(args.into_iter().chain(["-o", link.to_str().unwrap()]))
+                .unwrap();
+            assert!(matches!(run(cli), Err(CliError::OverwriteInput)));
+            fs::remove_file(link).unwrap();
+        }
+        for file in [network, services, screen, output] {
+            fs::remove_file(file).unwrap();
+        }
     }
 }

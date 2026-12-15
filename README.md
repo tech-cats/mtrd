@@ -1,6 +1,7 @@
 # MTRD: MeTRo Draw
 
-`mtrd` works with metro topology and schematic manifests. YAML is the primary
+`mtrd` renders topology graphs, schematic maps and passenger information
+displays (PIDS) from metro manifests. YAML is the primary
 human-editable format, while JSON uses the same schemas for WebUI interchange.
 
 ## Quick Start
@@ -82,7 +83,7 @@ mtrd example topology > my-map.yaml
 Use `mtrd example schematic > my-schematic.yaml` when you need an explicitly
 laid-out schematic rather than a topology graph. Bundled examples are printed
 as YAML. When checking or rendering a saved file, its extension selects YAML or
-JSON and the `--topology`/`--schematic` flag selects the strict manifest schema.
+JSON. Each input to `render --pids` may use either format independently.
 
 ## Commands
 
@@ -101,12 +102,17 @@ mtrd example topo
 mtrd example t
 mtrd example schematic
 mtrd example s
+mtrd example services
+mtrd example pids
 
 # Check topology syntax, schema, and renderability.
 mtrd check -t topology.yaml
 
 # Check a schematic manifest's syntax and schema.
 mtrd check -s schematic.yaml
+
+# Resolve every pattern in the supplied service catalogue.
+mtrd check --services topology.yaml services.yaml
 
 # The long manifest-kind flags and verbosity modes are also supported.
 mtrd check --topology -v topology.yaml
@@ -120,6 +126,9 @@ mtrd render -o map.svg -t map.yaml
 mtrd render -s schematic.yaml
 mtrd render --schematic -o schematic.svg schematic.json
 
+# Render an on-board passenger information display.
+mtrd render --pids topology.yaml services.yaml pids.yaml -o screen.svg
+
 # Without -o or -T, append .svg to the input path.
 mtrd render --topology map.yaml
 
@@ -127,7 +136,8 @@ mtrd render --topology map.yaml
 mtrd render -tT map.yaml
 ```
 
-`check` requires exactly one of `-t`/`--topology` or `-s`/`--schematic` and
+`check` requires exactly one of `-t`/`--topology`, `-s`/`--schematic` and
+`--services <TOPOLOGY>`. It
 accepts `.yaml`, `.yml`, and `.json` inputs. For a topology manifest, a
 successful check means the manifest can be processed by the topology renderer.
 It validates that:
@@ -143,6 +153,9 @@ It validates that:
 - a closed path contains at least three stations; and
 - a station occurs at most once in a single path.
 
+Service checks first validate the topology, then resolve every pattern in
+the supplied catalogue. An incomplete catalogue is allowed.
+
 These checks concern the manifest itself. Rendering can still fail because of
 an output filesystem error, such as an unwritable destination.
 
@@ -153,8 +166,196 @@ station-port compatibility, complete interchange anchors, octilinear legs,
 explicit and feasible corners, exclusive path geometry, finite render bounds,
 finite positions, finite positive lengths, and rejection of unknown fields.
 
-With `check -v`, `mtrd` prints the parsed map as canonical YAML after it passes
+With `check -v`, `mtrd` prints the checked manifest as canonical YAML after it passes
 validation. With `check -vv`, it prints the detailed Rust debug representation.
+
+## Services and passenger information displays
+
+Three files describe a screen. The [topology](crates/mtrd/examples/topology.yaml)
+defines lines, stations and connections. The [service catalogue](crates/mtrd/examples/services.yaml)
+defines directed journeys over that network. The [PIDS manifest](crates/mtrd/examples/pids.yaml)
+selects the current train state.
+
+### Two lines and five stations
+
+The four `mtrd example` commands describe the same small network. The Red
+Line runs from West through Central to Park. At Central, passengers can
+change to the Blue Line for North or South.
+
+![Two lines meeting at Central](crates/mtrd/examples/topology.yaml.svg)
+
+Run this from the workspace root to see the eastbound train approaching Central.
+
+```sh
+examples=crates/mtrd/examples
+cargo run -p mtrd -- render --pids "$examples/topology.yaml" "$examples/services.yaml" "$examples/pids.yaml"
+```
+
+![Red Line approaching Central](crates/mtrd/examples/pids.yaml.svg)
+
+### Hong Kong MTR
+
+The [Hong Kong example](crates/mtrd/examples/hk/) shows the East Rail Line
+from Lo Wu to Admiralty, approaching Hung Hom with a transfer to the Tuen Ma Line.
+
+```sh
+hk=crates/mtrd/examples/hk
+cargo run -p mtrd -- render --pids "$hk/topology.yaml" "$hk/services.yaml" "$hk/pids.yaml"
+```
+
+![East Rail Line approaching Hung Hom](crates/mtrd/examples/hk/pids.yaml.svg)
+
+The example uses the ten line codes and 98 station codes from MTR's
+[Next Train data dictionary, version 1.7](https://opendata.mtr.com.hk/doc/Next_Train_DataDictionary_v1.7.pdf).
+Each service uses its line code, such as `EAL`. Pattern IDs such as `LOW-ADM`
+are local to this example. The topology uses English and Traditional Chinese
+names from the [English](https://www.mtr.com.hk/en/customer/services/system_map.html)
+and [Chinese](https://www.mtr.com.hk/ch/customer/services/system_map.html)
+MTR maps. Stations with different codes remain distinct, so walking transfers
+such as Central to Hong Kong do not appear as same-station interchanges.
+
+The examples run offline. For other networks or updates, MTR publishes
+[lines and stations as CSV](https://data.gov.hk/en-data/dataset/mtr-data-routes-fares-barrier-free-facilities/resource/8daba4fe-b879-4a51-8962-27b4cffdc61c).
+The [Next Train API](https://data.gov.hk/en-data/dataset/mtr-data2-nexttrain-data)
+provides upcoming arrivals. It can distinguish trains via Racecourse (`RAC`)
+from the regular Fo Tan branch. It does not supply a complete service
+catalogue or map coordinates.
+
+### Berlin U-Bahn
+
+The [Berlin topology](crates/mtrd/examples/berlin/topology.yaml) covers all
+26 [U5 stations](https://www.bvg.de/de/verbindungen/linienuebersicht/u5)
+and short sections of [U2](https://www.bvg.de/de/verbindungen/linienuebersicht/u2),
+[U8](https://www.bvg.de/de/verbindungen/linienuebersicht/u8) and
+[U6](https://www.bvg.de/de/verbindungen/linienuebersicht/u6) for transfers.
+The [services](crates/mtrd/examples/berlin/services.yaml) include both U5
+directions and a short working to Kaulsdorf-Nord. The
+[display](crates/mtrd/examples/berlin/pids.yaml) uses German captions
+and local station IDs.
+
+```sh
+berlin=crates/mtrd/examples/berlin
+cargo run -p mtrd -- render --pids "$berlin/topology.yaml" "$berlin/services.yaml" "$berlin/pids.yaml"
+```
+
+![U5 approaching Alexanderplatz](crates/mtrd/examples/berlin/pids.yaml.svg)
+
+Both cities use hand-placed Cartesian coordinates, illustrative line colours
+and selected operating patterns. Neither example is a live timetable.
+
+### Define a service
+
+A service groups patterns under a passenger-facing identity. IDs are unique
+within the catalogue for services and within each service for patterns.
+A single-line service inherits the line's name and colour. For example,
+the Hong Kong catalogue includes these East Rail patterns.
+
+```yaml
+services:
+  - id: EAL
+    line: EAL
+    patterns:
+      - {id: LOW-ADM, from: LOW, via: [FOT], to: ADM}
+      - {id: ADM-LOW, from: ADM, via: [FOT], to: LOW}
+      - {id: ADM-LMC, from: ADM, via: [FOT], to: LMC}
+      - {id: ADM-RAC-TAP, from: ADM, via: [RAC], to: TAP}
+```
+
+Each pattern follows a unique path from `from` to `to`, passing through any
+`via` stations in order. Edges can be travelled in either direction, including
+the closing edge of a loop. Supply more waypoints if multiple journeys fit.
+A journey must visit each station at most once. To travel on a loop, choose
+distinct endpoints and use `via` to select the direction.
+
+Every traversed station is a stop by default. After resolving the journey,
+`skip` removes pass-through stations from the display. It cannot remove
+the origin, terminus or a section junction. The last stop is the terminus.
+
+### Through services
+
+For a train continuing across lines, replace the service's `line` with a
+`title` policy and give each pattern a list of sections. Each section starts
+where the previous one ends. Sections also accept `via`. Put any `skip`
+list on the pattern. This fictional example uses the
+[test network](crates/mtrd/tests/fixtures/topology.yaml) to illustrate a
+line change without suggesting that MTR or BVG operates this service.
+
+```yaml
+services:
+  - id: through
+    title: current-line
+    patterns:
+      - id: east
+        sections:
+          - {line: green, from: north, to: centre-west}
+          - {line: orange, from: centre-west, to: far-east}
+```
+
+With `title: current-line`, the screen shows Green Line approaching Centre
+West and Orange Line approaching Centre. At the origin it uses the first
+outgoing line. To keep a single identity across the same journey, replace
+`title: current-line` with the following service-level fields.
+
+```yaml
+title: service
+names:
+  en: [D]
+color: "#FF6319"
+```
+
+Supply every language in `options.languages.set`. The screen uses the first
+name in the primary language for stations, services and lines. Other names
+are aliases. The active identity supplies the header and diagram colour.
+
+### Select the display state
+
+```yaml
+service: red
+pattern: eastbound
+next: central
+```
+
+`next` must refer to a passenger stop on the selected pattern. The incoming
+interval uses chevrons, past intervals use grey and future intervals use
+the active colour. The visible window stays fixed near either end.
+
+Interchange badges follow topology line order. At the next station the
+renderer excludes both the incoming and outgoing lines of the train.
+A station without other lines has no interchange row. This works with a
+catalogue containing only the selected service.
+
+By default the CLI appends `.svg` to the PIDS path. Use `-o FILE` or `-T` to
+override the destination. Each input accepts YAML or JSON independently.
+Library callers can use `resolve_services(&topology, &services)` to inspect
+the traversal, line for each interval and stop indices, or
+`render_pids_svg(&topology, &services, &pids)` to generate SVG directly.
+
+**Migration from the two-file CLI.** Move each topology line's `routes`
+into service patterns. Use the first and last station as endpoints and
+supply interior stations as `via` where necessary. Replace PIDS `line` and
+`route` with `service` and `pattern`. Remove `labels.line` and put the full
+display name in the relevant `names` map. Pass the service file between
+the topology and PIDS files.
+
+### Optional display settings
+
+The PIDS manifest accepts these settings, shown with their default values.
+
+```yaml
+display:
+  width: 1920
+  height: 360
+  font-family: Noto Sans
+  visible-stations: 5
+  past-color: "#AAAAAA"
+labels:
+  terminus: Terminus
+  next-station: Next Station
+  interchange: Interchange for
+```
+
+Use six-digit hex colours for PIDS. The layout scales from a 16:3 canvas,
+estimates text widths and relies on fonts installed in the SVG viewer.
 
 ## Topology manifest library API
 
@@ -290,9 +491,8 @@ also specified in metres and converted to SVG user units by the global scale.
 Canonical YAML and JSON always include `coordinates`, `type`, and the resolved
 `axes`, including when defaults were omitted on input.
 
-The bundled topology example contains an ordinary line, a branched line, and a
-loop line. Print it with `mtrd example topology`, or inspect
-[`crates/mtrd/examples/topology.yaml`](crates/mtrd/examples/topology.yaml).
+For shared segments and branches, see the East Rail and Tseung Kwan O lines
+in the [Hong Kong topology](crates/mtrd/examples/hk/topology.yaml).
 
 An explicit `transparent: false` may accompany a background colour and
 `colour` is accepted on input; canonical output uses `color` and omits the

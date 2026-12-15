@@ -1,0 +1,33 @@
+services:
+- id: green
+  line: green
+  patterns:
+  - id: southeast
+    from: north
+    to: south-east
+  - id: short
+    from: north
+    to: lower-centre
+  - id: express
+    from: north
+    to: south-east
+    skip:
+    - upper-west
+    - lower-centre
+- id: orange
+  line: orange
+  patterns:
+  - id: southwest
+    from: far-west
+    to: south-west
+- id: through
+  title: current-line
+  patterns:
+  - id: east
+    sections:
+    - line: green
+      from: north
+      to: centre-west
+    - line: orange
+      from: centre-west
+      to: far-east

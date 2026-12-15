@@ -1,0 +1,7 @@
+service: U5
+pattern: westbound
+next: alexanderplatz
+labels:
+  terminus: Endstation
+  next-station: Nächster Halt
+  interchange: Übergang zu

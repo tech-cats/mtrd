@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2156 1941" width="2156" height="1941" role="img">
+  <title>Metro topology map</title>
+  <rect x="0" y="0" width="2156" height="1941" fill="#FFFFFF" />
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path data-line-id="EAL" d="M803 1418 L913 1308" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M913 1308 L913 1208" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M913 1208 L848 883" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M848 883 L848 568" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M848 568 L848 498" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M848 498 L718 388" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M718 388 L658 328" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M658 328 L718 268" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M718 268 L718 228" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M718 228 L718 188" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M718 188 L718 148" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M718 148 L718 108" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M718 108 L813 48" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M718 388 L778 328" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M778 328 L718 268" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="EAL" d="M718 108 L618 48" stroke="#5EB6E4" stroke-width="5" />
+    <path data-line-id="TML" d="M1273 73 L1223 123" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1223 123 L1173 173" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1173 173 L1123 223" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1123 223 L1073 273" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1073 273 L1023 323" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1023 323 L973 373" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M973 373 L923 423" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M923 423 L848 498" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M848 498 L1012 594" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1012 594 L1188 678" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1188 678 L1188 748" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1188 748 L1188 808" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1188 808 L1188 941" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1188 941 L1028 1118" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M1028 1118 L913 1208" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M913 1208 L773 1313" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M773 1313 L538 853" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M538 853 L443 718" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M443 718 L428 533" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M428 533 L328 433" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M328 433 L258 363" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M258 363 L198 313" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M198 313 L128 243" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M128 243 L58 173" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M58 173 L58 263" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="TML" d="M58 263 L58 353" stroke="#9A3B26" stroke-width="5" />
+    <path data-line-id="KTL" d="M1148 1218 L1028 1118" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M1028 1118 L648 818" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M648 818 L652 806.75 L652 784.25 L648 773" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M648 773 L644 763 L644 743 L648 733" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M648 733 L738 658" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M738 658 L848 568" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M848 568 L933 678" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M933 678 L1018 793" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M1018 793 L1188 678" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M1188 678 L1288 758" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M1288 758 L1393 843" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M1393 843 L1468 903" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M1468 903 L1548 983" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M1548 983 L1628 1063" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M1628 1063 L1708 1143" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="KTL" d="M1708 1143 L1727.799 1128.858 L1773.858 1082.799 L1788 1063" stroke="#00AB4E" stroke-width="5" />
+    <path data-line-id="TWL" d="M578 1588 L599.56 1576.723 L786.263 1435.659 L803 1418" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M803 1418 L523 1148" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M523 1148 L623 913" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M623 913 L648 818" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M648 818 L644 806.75 L644 784.25 L648 773" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M648 773 L652 763 L652 743 L648 733" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M648 733 L593 683" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M593 683 L538 633" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M538 633 L483 583" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M483 583 L428 533" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M428 533 L328 598" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M328 598 L538 453" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M538 453 L538 393" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M538 393 L538 333" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="TWL" d="M538 333 L538 273" stroke="#ED1D24" stroke-width="5" />
+    <path data-line-id="ISL" d="M98 1108 L218 1228" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M218 1228 L338 1348" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M338 1348 L458 1468" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M458 1468 L578 1588" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M578 1588 L594.737 1570.341 L781.44 1429.277 L803 1418" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M803 1418 L898 1513" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M898 1513 L993 1608" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M993 1608 L1088 1703" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M1088 1703 L1183 1608" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M1183 1608 L1278 1513" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M1278 1513 L1292.142 1493.201 L1353.201 1432.142 L1373 1418" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M1373 1418 L1468 1513" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M1468 1513 L1563 1608" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M1563 1608 L1658 1703" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M1658 1703 L1753 1798" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="ISL" d="M1753 1798 L1848 1893" stroke="#007DC5" stroke-width="5" />
+    <path data-line-id="SIL" d="M803 1418 L803 1528" stroke="#BAC429" stroke-width="5" />
+    <path data-line-id="SIL" d="M803 1528 L753 1578" stroke="#BAC429" stroke-width="5" />
+    <path data-line-id="SIL" d="M753 1578 L703 1628" stroke="#BAC429" stroke-width="5" />
+    <path data-line-id="SIL" d="M703 1628 L653 1678" stroke="#BAC429" stroke-width="5" />
+    <path data-line-id="TKL" d="M1278 1513 L1297.799 1498.858 L1358.858 1437.799 L1373 1418" stroke="#7D499D" stroke-width="5" />
+    <path data-line-id="TKL" d="M1373 1418 L1708 1143" stroke="#7D499D" stroke-width="5" />
+    <path data-line-id="TKL" d="M1708 1143 L1722.142 1123.201 L1768.201 1077.142 L1788 1063" stroke="#7D499D" stroke-width="5" />
+    <path data-line-id="TKL" d="M1788 1063 L1868 983" stroke="#7D499D" stroke-width="5" />
+    <path data-line-id="TKL" d="M1868 983 L1868 908" stroke="#7D499D" stroke-width="5" />
+    <path data-line-id="TKL" d="M1868 908 L1868 833" stroke="#7D499D" stroke-width="5" />
+    <path data-line-id="TKL" d="M1868 983 L1948 1063" stroke="#7D499D" stroke-width="5" />
+    <path data-line-id="TCL" d="M378 1118 L370.863 1094.739 L357.207 992.318 L358 968" stroke="#F7943E" stroke-width="5" />
+    <path data-line-id="TCL" d="M358 968 L383 838" stroke="#F7943E" stroke-width="5" />
+    <path data-line-id="TCL" d="M383 838 L443 718" stroke="#F7943E" stroke-width="5" />
+    <path data-line-id="TCL" d="M443 718 L328 598" stroke="#F7943E" stroke-width="5" />
+    <path data-line-id="TCL" d="M328 598 L213 720" stroke="#F7943E" stroke-width="5" />
+    <path data-line-id="TCL" d="M213 720 L128 805" stroke="#F7943E" stroke-width="5" />
+    <path data-line-id="TCL" d="M128 805 L48 885" stroke="#F7943E" stroke-width="5" />
+    <path data-line-id="AEL" d="M378 1118 L378.793 1093.682 L365.137 991.261 L358 968" stroke="#00888A" stroke-width="5" />
+    <path data-line-id="AEL" d="M358 968 L213 720" stroke="#00888A" stroke-width="5" />
+    <path data-line-id="AEL" d="M213 720 L138 645" stroke="#00888A" stroke-width="5" />
+    <path data-line-id="AEL" d="M138 645 L63 570" stroke="#00888A" stroke-width="5" />
+    <path data-line-id="DRL" d="M128 805 L143 897" stroke="#F173AC" stroke-width="5" />
+  </g>
+  <g font-family="sans-serif" font-size="14">
+    <g data-station-id="ADM"><circle cx="803" cy="1418" r="3.75" fill="#FFFFFF" /><circle cx="803" cy="1418" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="EXC"><circle cx="913" cy="1308" r="3.125" fill="#FFFFFF" /><circle cx="913" cy="1308" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="HUH"><circle cx="913" cy="1208" r="3.75" fill="#FFFFFF" /><circle cx="913" cy="1208" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="MKK"><circle cx="848" cy="883" r="3.125" fill="#FFFFFF" /><circle cx="848" cy="883" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="KOT"><circle cx="848" cy="568" r="3.75" fill="#FFFFFF" /><circle cx="848" cy="568" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="TAW"><circle cx="848" cy="498" r="3.75" fill="#FFFFFF" /><circle cx="848" cy="498" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="SHT"><circle cx="718" cy="388" r="3.125" fill="#FFFFFF" /><circle cx="718" cy="388" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="FOT"><circle cx="658" cy="328" r="3.125" fill="#FFFFFF" /><circle cx="658" cy="328" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="UNI"><circle cx="718" cy="268" r="3.125" fill="#FFFFFF" /><circle cx="718" cy="268" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="TAP"><circle cx="718" cy="228" r="3.125" fill="#FFFFFF" /><circle cx="718" cy="228" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="TWO"><circle cx="718" cy="188" r="3.125" fill="#FFFFFF" /><circle cx="718" cy="188" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="FAN"><circle cx="718" cy="148" r="3.125" fill="#FFFFFF" /><circle cx="718" cy="148" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="SHS"><circle cx="718" cy="108" r="3.125" fill="#FFFFFF" /><circle cx="718" cy="108" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="LOW"><circle cx="813" cy="48" r="3.125" fill="#FFFFFF" /><circle cx="813" cy="48" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="RAC"><circle cx="778" cy="328" r="3.125" fill="#FFFFFF" /><circle cx="778" cy="328" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="LMC"><circle cx="618" cy="48" r="3.125" fill="#FFFFFF" /><circle cx="618" cy="48" r="3.75" fill="none" stroke="#5EB6E4" stroke-width="1.25" />
+</g>
+    <g data-station-id="WKS"><circle cx="1273" cy="73" r="3.125" fill="#FFFFFF" /><circle cx="1273" cy="73" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="MOS"><circle cx="1223" cy="123" r="3.125" fill="#FFFFFF" /><circle cx="1223" cy="123" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="HEO"><circle cx="1173" cy="173" r="3.125" fill="#FFFFFF" /><circle cx="1173" cy="173" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="TSH"><circle cx="1123" cy="223" r="3.125" fill="#FFFFFF" /><circle cx="1123" cy="223" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="SHM"><circle cx="1073" cy="273" r="3.125" fill="#FFFFFF" /><circle cx="1073" cy="273" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="CIO"><circle cx="1023" cy="323" r="3.125" fill="#FFFFFF" /><circle cx="1023" cy="323" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="STW"><circle cx="973" cy="373" r="3.125" fill="#FFFFFF" /><circle cx="973" cy="373" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="CKT"><circle cx="923" cy="423" r="3.125" fill="#FFFFFF" /><circle cx="923" cy="423" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="HIK"><circle cx="1012" cy="594" r="3.125" fill="#FFFFFF" /><circle cx="1012" cy="594" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="DIH"><circle cx="1188" cy="678" r="3.75" fill="#FFFFFF" /><circle cx="1188" cy="678" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="KAT"><circle cx="1188" cy="748" r="3.125" fill="#FFFFFF" /><circle cx="1188" cy="748" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="SUW"><circle cx="1188" cy="808" r="3.125" fill="#FFFFFF" /><circle cx="1188" cy="808" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="TKW"><circle cx="1188" cy="941" r="3.125" fill="#FFFFFF" /><circle cx="1188" cy="941" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="HOM"><circle cx="1028" cy="1118" r="3.75" fill="#FFFFFF" /><circle cx="1028" cy="1118" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="ETS"><circle cx="773" cy="1313" r="3.125" fill="#FFFFFF" /><circle cx="773" cy="1313" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="AUS"><circle cx="538" cy="853" r="3.125" fill="#FFFFFF" /><circle cx="538" cy="853" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="NAC"><circle cx="443" cy="718" r="3.75" fill="#FFFFFF" /><circle cx="443" cy="718" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="MEF"><circle cx="428" cy="533" r="3.75" fill="#FFFFFF" /><circle cx="428" cy="533" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="TWW"><circle cx="328" cy="433" r="3.125" fill="#FFFFFF" /><circle cx="328" cy="433" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="KSR"><circle cx="258" cy="363" r="3.125" fill="#FFFFFF" /><circle cx="258" cy="363" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="YUL"><circle cx="198" cy="313" r="3.125" fill="#FFFFFF" /><circle cx="198" cy="313" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="LOP"><circle cx="128" cy="243" r="3.125" fill="#FFFFFF" /><circle cx="128" cy="243" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="TIS"><circle cx="58" cy="173" r="3.125" fill="#FFFFFF" /><circle cx="58" cy="173" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="SIH"><circle cx="58" cy="263" r="3.125" fill="#FFFFFF" /><circle cx="58" cy="263" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="TUM"><circle cx="58" cy="353" r="3.125" fill="#FFFFFF" /><circle cx="58" cy="353" r="3.75" fill="none" stroke="#9A3B26" stroke-width="1.25" />
+</g>
+    <g data-station-id="WHA"><circle cx="1148" cy="1218" r="3.125" fill="#FFFFFF" /><circle cx="1148" cy="1218" r="3.75" fill="none" stroke="#00AB4E" stroke-width="1.25" />
+</g>
+    <g data-station-id="YMT"><circle cx="648" cy="818" r="3.75" fill="#FFFFFF" /><circle cx="648" cy="818" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="MOK"><circle cx="648" cy="773" r="3.75" fill="#FFFFFF" /><circle cx="648" cy="773" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="PRE"><circle cx="648" cy="733" r="3.75" fill="#FFFFFF" /><circle cx="648" cy="733" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="SKM"><circle cx="738" cy="658" r="3.125" fill="#FFFFFF" /><circle cx="738" cy="658" r="3.75" fill="none" stroke="#00AB4E" stroke-width="1.25" />
+</g>
+    <g data-station-id="LOF"><circle cx="933" cy="678" r="3.125" fill="#FFFFFF" /><circle cx="933" cy="678" r="3.75" fill="none" stroke="#00AB4E" stroke-width="1.25" />
+</g>
+    <g data-station-id="WTS"><circle cx="1018" cy="793" r="3.125" fill="#FFFFFF" /><circle cx="1018" cy="793" r="3.75" fill="none" stroke="#00AB4E" stroke-width="1.25" />
+</g>
+    <g data-station-id="CHH"><circle cx="1288" cy="758" r="3.125" fill="#FFFFFF" /><circle cx="1288" cy="758" r="3.75" fill="none" stroke="#00AB4E" stroke-width="1.25" />
+</g>
+    <g data-station-id="KOB"><circle cx="1393" cy="843" r="3.125" fill="#FFFFFF" /><circle cx="1393" cy="843" r="3.75" fill="none" stroke="#00AB4E" stroke-width="1.25" />
+</g>
+    <g data-station-id="NTK"><circle cx="1468" cy="903" r="3.125" fill="#FFFFFF" /><circle cx="1468" cy="903" r="3.75" fill="none" stroke="#00AB4E" stroke-width="1.25" />
+</g>
+    <g data-station-id="KWT"><circle cx="1548" cy="983" r="3.125" fill="#FFFFFF" /><circle cx="1548" cy="983" r="3.75" fill="none" stroke="#00AB4E" stroke-width="1.25" />
+</g>
+    <g data-station-id="LAT"><circle cx="1628" cy="1063" r="3.125" fill="#FFFFFF" /><circle cx="1628" cy="1063" r="3.75" fill="none" stroke="#00AB4E" stroke-width="1.25" />
+</g>
+    <g data-station-id="YAT"><circle cx="1708" cy="1143" r="3.75" fill="#FFFFFF" /><circle cx="1708" cy="1143" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="TIK"><circle cx="1788" cy="1063" r="3.75" fill="#FFFFFF" /><circle cx="1788" cy="1063" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="CEN"><circle cx="578" cy="1588" r="3.75" fill="#FFFFFF" /><circle cx="578" cy="1588" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="TST"><circle cx="523" cy="1148" r="3.125" fill="#FFFFFF" /><circle cx="523" cy="1148" r="3.75" fill="none" stroke="#ED1D24" stroke-width="1.25" />
+</g>
+    <g data-station-id="JOR"><circle cx="623" cy="913" r="3.125" fill="#FFFFFF" /><circle cx="623" cy="913" r="3.75" fill="none" stroke="#ED1D24" stroke-width="1.25" />
+</g>
+    <g data-station-id="SSP"><circle cx="593" cy="683" r="3.125" fill="#FFFFFF" /><circle cx="593" cy="683" r="3.75" fill="none" stroke="#ED1D24" stroke-width="1.25" />
+</g>
+    <g data-station-id="CSW"><circle cx="538" cy="633" r="3.125" fill="#FFFFFF" /><circle cx="538" cy="633" r="3.75" fill="none" stroke="#ED1D24" stroke-width="1.25" />
+</g>
+    <g data-station-id="LCK"><circle cx="483" cy="583" r="3.125" fill="#FFFFFF" /><circle cx="483" cy="583" r="3.75" fill="none" stroke="#ED1D24" stroke-width="1.25" />
+</g>
+    <g data-station-id="LAK"><circle cx="328" cy="598" r="3.75" fill="#FFFFFF" /><circle cx="328" cy="598" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="KWF"><circle cx="538" cy="453" r="3.125" fill="#FFFFFF" /><circle cx="538" cy="453" r="3.75" fill="none" stroke="#ED1D24" stroke-width="1.25" />
+</g>
+    <g data-station-id="KWH"><circle cx="538" cy="393" r="3.125" fill="#FFFFFF" /><circle cx="538" cy="393" r="3.75" fill="none" stroke="#ED1D24" stroke-width="1.25" />
+</g>
+    <g data-station-id="TWH"><circle cx="538" cy="333" r="3.125" fill="#FFFFFF" /><circle cx="538" cy="333" r="3.75" fill="none" stroke="#ED1D24" stroke-width="1.25" />
+</g>
+    <g data-station-id="TSW"><circle cx="538" cy="273" r="3.125" fill="#FFFFFF" /><circle cx="538" cy="273" r="3.75" fill="none" stroke="#ED1D24" stroke-width="1.25" />
+</g>
+    <g data-station-id="KET"><circle cx="98" cy="1108" r="3.125" fill="#FFFFFF" /><circle cx="98" cy="1108" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="HKU"><circle cx="218" cy="1228" r="3.125" fill="#FFFFFF" /><circle cx="218" cy="1228" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="SYP"><circle cx="338" cy="1348" r="3.125" fill="#FFFFFF" /><circle cx="338" cy="1348" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="SHW"><circle cx="458" cy="1468" r="3.125" fill="#FFFFFF" /><circle cx="458" cy="1468" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="WAC"><circle cx="898" cy="1513" r="3.125" fill="#FFFFFF" /><circle cx="898" cy="1513" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="CAB"><circle cx="993" cy="1608" r="3.125" fill="#FFFFFF" /><circle cx="993" cy="1608" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="TIH"><circle cx="1088" cy="1703" r="3.125" fill="#FFFFFF" /><circle cx="1088" cy="1703" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="FOH"><circle cx="1183" cy="1608" r="3.125" fill="#FFFFFF" /><circle cx="1183" cy="1608" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="NOP"><circle cx="1278" cy="1513" r="3.75" fill="#FFFFFF" /><circle cx="1278" cy="1513" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="QUB"><circle cx="1373" cy="1418" r="3.75" fill="#FFFFFF" /><circle cx="1373" cy="1418" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="TAK"><circle cx="1468" cy="1513" r="3.125" fill="#FFFFFF" /><circle cx="1468" cy="1513" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="SWH"><circle cx="1563" cy="1608" r="3.125" fill="#FFFFFF" /><circle cx="1563" cy="1608" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="SKW"><circle cx="1658" cy="1703" r="3.125" fill="#FFFFFF" /><circle cx="1658" cy="1703" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="HFC"><circle cx="1753" cy="1798" r="3.125" fill="#FFFFFF" /><circle cx="1753" cy="1798" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="CHW"><circle cx="1848" cy="1893" r="3.125" fill="#FFFFFF" /><circle cx="1848" cy="1893" r="3.75" fill="none" stroke="#007DC5" stroke-width="1.25" />
+</g>
+    <g data-station-id="OCP"><circle cx="803" cy="1528" r="3.125" fill="#FFFFFF" /><circle cx="803" cy="1528" r="3.75" fill="none" stroke="#BAC429" stroke-width="1.25" />
+</g>
+    <g data-station-id="WCH"><circle cx="753" cy="1578" r="3.125" fill="#FFFFFF" /><circle cx="753" cy="1578" r="3.75" fill="none" stroke="#BAC429" stroke-width="1.25" />
+</g>
+    <g data-station-id="LET"><circle cx="703" cy="1628" r="3.125" fill="#FFFFFF" /><circle cx="703" cy="1628" r="3.75" fill="none" stroke="#BAC429" stroke-width="1.25" />
+</g>
+    <g data-station-id="SOH"><circle cx="653" cy="1678" r="3.125" fill="#FFFFFF" /><circle cx="653" cy="1678" r="3.75" fill="none" stroke="#BAC429" stroke-width="1.25" />
+</g>
+    <g data-station-id="TKO"><circle cx="1868" cy="983" r="3.125" fill="#FFFFFF" /><circle cx="1868" cy="983" r="3.75" fill="none" stroke="#7D499D" stroke-width="1.25" />
+</g>
+    <g data-station-id="HAH"><circle cx="1868" cy="908" r="3.125" fill="#FFFFFF" /><circle cx="1868" cy="908" r="3.75" fill="none" stroke="#7D499D" stroke-width="1.25" />
+</g>
+    <g data-station-id="POA"><circle cx="1868" cy="833" r="3.125" fill="#FFFFFF" /><circle cx="1868" cy="833" r="3.75" fill="none" stroke="#7D499D" stroke-width="1.25" />
+</g>
+    <g data-station-id="LHP"><circle cx="1948" cy="1063" r="3.125" fill="#FFFFFF" /><circle cx="1948" cy="1063" r="3.75" fill="none" stroke="#7D499D" stroke-width="1.25" />
+</g>
+    <g data-station-id="HOK"><circle cx="378" cy="1118" r="3.75" fill="#FFFFFF" /><circle cx="378" cy="1118" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="KOW"><circle cx="358" cy="968" r="3.75" fill="#FFFFFF" /><circle cx="358" cy="968" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="OLY"><circle cx="383" cy="838" r="3.125" fill="#FFFFFF" /><circle cx="383" cy="838" r="3.75" fill="none" stroke="#F7943E" stroke-width="1.25" />
+</g>
+    <g data-station-id="TSY"><circle cx="213" cy="720" r="3.75" fill="#FFFFFF" /><circle cx="213" cy="720" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="SUN"><circle cx="128" cy="805" r="3.75" fill="#FFFFFF" /><circle cx="128" cy="805" r="4.375" fill="none" stroke="#000000" stroke-width="1.25" />
+</g>
+    <g data-station-id="TUC"><circle cx="48" cy="885" r="3.125" fill="#FFFFFF" /><circle cx="48" cy="885" r="3.75" fill="none" stroke="#F7943E" stroke-width="1.25" />
+</g>
+    <g data-station-id="AIR"><circle cx="138" cy="645" r="3.125" fill="#FFFFFF" /><circle cx="138" cy="645" r="3.75" fill="none" stroke="#00888A" stroke-width="1.25" />
+</g>
+    <g data-station-id="AWE"><circle cx="63" cy="570" r="3.125" fill="#FFFFFF" /><circle cx="63" cy="570" r="3.75" fill="none" stroke="#00888A" stroke-width="1.25" />
+</g>
+    <g data-station-id="DIS"><circle cx="143" cy="897" r="3.125" fill="#FFFFFF" /><circle cx="143" cy="897" r="3.75" fill="none" stroke="#F173AC" stroke-width="1.25" />
+</g>
+  </g>
+</svg>

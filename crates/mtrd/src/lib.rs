@@ -9,7 +9,9 @@
 mod generation;
 mod languages;
 mod manifest_format;
+mod pids;
 mod schematic;
+mod service;
 mod topology;
 
 use std::collections::BTreeMap;
@@ -18,6 +20,7 @@ pub use generation::{
     DensityEstimator, DensityReshapeOptions, DensityWarpMethod, GenerationManifest,
 };
 pub use languages::{LanguageError, Languages};
+pub use pids::{PidsDisplay, PidsLabels, PidsManifest, PidsRenderError, render_pids_svg};
 pub use schematic::{
     OctilinearAxis, SchematicBackgroundOptions, SchematicCommonStationFill,
     SchematicCommonStationOptions, SchematicCommonStationStroke, SchematicCorner,
@@ -27,6 +30,11 @@ pub use schematic::{
     SchematicRouteVisit, SchematicStation, SchematicStationColor, SchematicStationOptions,
     SchematicStationPort, SchematicStationSymbol, SchematicStrokeAlignment, SchematicValueError,
     render_schematic_svg, validate_schematic,
+};
+pub use service::{
+    PatternError, ResolvedPattern, ResolvedService, Service, ServiceError, ServiceIdentity,
+    ServiceManifest, ServiceNetwork, ServicePattern, ServiceSection, ServiceTitle,
+    resolve_services,
 };
 pub use topology::{
     ContractedEdge, ContractedNode, ContractedPath, ContractedTopology, DensityAnalysis,
