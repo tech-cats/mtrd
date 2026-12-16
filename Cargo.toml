@@ -6,7 +6,7 @@ default-members = ["crates/mtrd"]
 [workspace.package]
 version = "0.0.0"
 edition = "2024"
-license = "Apache-2.0"
+license = "LGPL-3.0-only"
 repository = "https://github.com/tech-cats/metro-draw"
 readme = "README.md"
 

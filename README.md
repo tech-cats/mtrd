@@ -561,3 +561,9 @@ strokes, rounded explicit corners, circles, and oriented interchange capsules;
 labels, legends, titles, and line marks remain deferred.
 [`crates/mtrd/examples/schematic.yaml`](crates/mtrd/examples/schematic.yaml) is
 a representative semantic manifest.
+
+## Licence
+
+MTRD is licensed under the [GNU Lesser General Public License, version 3
+only](LICENSE) (`LGPL-3.0-only`). It incorporates the terms of the
+[GNU General Public License, version 3](COPYING).
